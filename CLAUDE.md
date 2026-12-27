@@ -8,7 +8,7 @@ Read the `minecraft-mods` skill first. It holds the cross-mod rules: dual-versio
 
 - Java 25: `JAVA_HOME` set to a JDK 25, then `./gradlew build`. The jar is written to `build/libs/`.
 - No unit tests; the check is a clean build plus a run in a Modrinth App instance (see the skill).
-- Two jars: `./gradlew build` (26.1.x and 26.2, `booksmart-X.Y.Z+26.1.jar`) and `./gradlew build -PmcTarget=26.3` (`+26.3`); see `VERSIONS.md`. The 26.1 and 26.2 versions differ in the toast manager and screen setters; resolve by name through reflection, and compile against 26.2 with `-Pminecraft_version=26.2 -Pfabric_version=0.158.0+26.2` before claiming support.
+- Three jars: `./gradlew build` (26.1.x and 26.2, `booksmart-X.Y.Z+26.1.jar`) and `./gradlew build -PmcTarget=26.3` (`+26.3`) and `-PmcTarget=26.4` (`+26.4`); see `VERSIONS.md`. The 26.1 and 26.2 versions differ in the toast manager and screen setters; resolve by name through reflection, and compile against 26.2 with `-Pminecraft_version=26.2 -Pfabric_version=0.158.0+26.2` before claiming support.
 - Container clicks carry a state id: at most one click per tick, or the server ignores them and the craft loop stalls.
 
 ## Release

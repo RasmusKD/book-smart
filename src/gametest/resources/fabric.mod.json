@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "booksmart-test",
+  "version": "1.0.0",
+  "name": "Book Smart client gametest",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "com.rasmus.booksmart.test.BookSmartClientGameTest"
+    ]
+  },
+  "depends": {
+    "booksmart": "*"
+  }
+}
